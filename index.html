@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            width: 80%;
+            display: flex;
+            flex-wrap: wrap;
+            margin: auto;
+            margin-top: 100px;
+            gap: 10px;
+        }
+        .container > div {
+            background-color: crimson;
+            flex: 1 1 calc(100% - 16px);
+            height: 200px;
+            font-size: xx-large;
+            text-align: center;
+            color: white;
+            align-content: center;
+            border-radius: 10px;
+        }
+        .container >div:hover {
+            transform: scale(1.02);
+        }
+        @media (min-width: 600px) {
+            .container > div {
+                flex: 1 1 calc(50% - 16px);
+            }
+        }
+        @media (min-width: 900px) {
+            .container > div {
+                flex: 1 1 calc(25% - 16px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div>Item1</div>
+        <div>Item2</div>
+        <div>Item3</div>
+        <div>Item4</div>
+        <div>Item5</div>
+        <div>Item6</div>
+        <div>Item7</div>
+        <div>Item8</div>
+    </div>
+</body>
+</html>
